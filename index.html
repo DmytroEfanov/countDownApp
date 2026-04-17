@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Таймер Зворотного Відліку</title>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="timer-container">
+        <div class="display">
+            <input type="text" id="timeDisplay" value="00:30:00" autocomplete="off" spellcheck="false">
+        </div>
+
+        <!-- Controls -->
+        <!-- коли залишається 1 хвилина зроби якусь пульсуючу анімацію фона, щоб було зрозуміло що скоро кінець -->
+
+        <section id="controlsSection">
+            <div class="controls">
+                <button id="startBtn" class="btn btn-primary">Пуск</button>
+                <button id="stopBtn" class="btn btn-danger">Стоп</button>
+                <button id="restartBtn" class="btn btn-secondary">Перезапуск</button>
+            </div>
+            <div class="settings-panel">
+                <div class="input-group">
+                    <select id="hoursInput"></select>
+                    <label>годин</label>
+                </div>
+                <div class="input-group">
+                    <select id="minutesInput"></select>
+                    <label>хвилин</label>
+                </div>
+            </div>
+        </section>
+
+        <button id="toggleVisibleBtn" class="btn btn-secondary">Сховати управління</button>
+
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="burnText.js"></script>
+    <script src="fire.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
